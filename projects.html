@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<meta content="Discover practical technology project ideas across AI, IoT and robotics." name="description"/><meta content="#F7FAFF" name="theme-color"/>
+
+<title>Projects | AIVIA</title>
+
+<link href="CSS/style.css" rel="stylesheet"/></head><body><header class="header" id="top">
+
+<nav class="navbar">
+<a aria-label="AIVIA Home" class="logo" href="index.html"><span class="logo-icon">A</span><span>AIVIA</span></a>
+
+<ul class="nav-links" id="navLinks">
+
+<li><a data-i18n="home" href="index.html">{home}</a></li>
+<li><a data-i18n="about" href="about.html">{about}</a></li>
+<li><a data-i18n="fields" href="fields.html">{fields}</a></li>
+<li><a class="active" data-i18n="projects" href="projects.html">{projects}</a></li>
+<li><a data-i18n="contact" href="contact.html">{contact}</a></li>
+
+</ul>
+
+<div class="nav-actions">
+
+<button class="language-btn" id="languageBtn" type="button">AR</button>
+<button aria-label="Toggle dark mode" class="theme-btn" id="themeBtn" type="button">☾</button>
+<button aria-expanded="false" aria-label="Open navigation menu" class="menu-btn" id="menuBtn" type="button">☰</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<main>
+    <section class="page-hero">
+        <span class="section-label" data-i18n="projects_label">GET INSPIRED</span>
+    <h1 data-i18n="projects_title">Discover Practical Projects</h1>
+    <p data-i18n="projects_description">Explore ideas that turn knowledge into real-world experience.</p>
+    <img alt="A futuristic engineering workspace with robotics, sensors and electronic components." class="page-hero-image" src="Images/projects.webp"/></section>
+<section class="content-section">
+    <div class="filter-bar">
+        <label data-i18n="search_projects" for="projectSearch">Find a project</label>
+        <input class="site-search" data-i18n-placeholder="project_search_placeholder" id="projectSearch" placeholder="Search projects..." type="search"/></div>
+<div class="projects-grid searchable-grid" id="projectsGrid">
+
+<article class="project-card searchable-item" data-search="smart home iot sensors automation">
+    <div class="project-image project-image-one">
+        <span>⌂</span>
+    </div>
+    <div class="project-info">
+        <span class="project-category">IoT</span>
+        <h3 data-i18n="project_smart_home">Smart Home System</h3>
+        <p data-i18n="project_smart_home_desc">Explore how connected devices and sensors can make everyday life smarter.</p>
+        <a class="project-link" data-i18n="project_explore" href="fields.html">Explore Project →</a>
+    </div>
+</article>
+<article class="project-card searchable-item" data-search="artificial intelligence image recognition computer vision">
+    <div class="project-image project-image-two">
+        <span>✧</span>
+    </div>
+    <div class="project-info">
+        <span class="project-category">AI</span>
+        <h3 data-i18n="project_ai">AI Image Recognition</h3>
+        <p data-i18n="project_ai_desc">Discover how artificial intelligence can identify and understand images.</p>
+        <a class="project-link" data-i18n="project_explore" href="fields.html">Explore Project →</a>
+    </div>
+</article>
+<article class="project-card searchable-item" data-search="robot safety embedded sensors robotics">
+    <div class="project-image project-image-three">
+        <span>◈</span>
+    </div>
+    <div class="project-info">
+        <span class="project-category">Robotics</span>
+        <h3 data-i18n="project_robot">Smart Safety Robot</h3>
+        <p data-i18n="project_robot_desc">Explore robotics, sensors and intelligent safety monitoring systems.</p>
+        <a class="project-link" data-i18n="project_explore" href="fields.html">Explore Project →</a>
+    </div>
+</article>
+</div>
+<p class="empty-state" data-i18n="no_results" hidden="" id="projectsEmpty">No results found</p>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="footer-content">
+<div class="footer-brand">
+    <a class="logo" href="index.html">
+    <span class="logo-icon">A</span>
+    <span>AIVIA</span>
+</a>
+<p data-i18n="footer_description">Explore technology. Build your future.</p>
+</div>
+<div class="footer-links">
+    <h3 data-i18n="footer_quick_links">Quick Links</h3>
+<a data-i18n="home" href="index.html">Home</a>
+<a data-i18n="about" href="about.html">About</a>
+<a data-i18n="fields" href="fields.html">Tech Fields</a>
+<a data-i18n="projects" href="projects.html">Projects</a>
+<a data-i18n="contact" href="contact.html">Contact</a>
+</div>
+<div class="footer-contact">
+    <h3 data-i18n="contact">Contact</h3>
+    <p data-i18n="footer_contact_text">Have an idea or suggestion?</p>
+    <a data-i18n="footer_contact_link" href="contact.html">Get in Touch</a>
+</div>
+<div class="footer-social">
+    <h3 data-i18n="footer_follow">Follow Us</h3>
+    <p data-i18n="footer_social_text">Explore. Learn. Innovate.</p>
+</div>
+</div>
+<div class="footer-bottom">
+    <p>© <span id="currentYear"></span> AIVIA. <span data-i18n="footer_rights">All Rights Reserved.</span></p>
+    <a data-i18n="footer_top" href="#top">Back to Top</a>
+</div>
+</footer>
+<script src="JS/translations.js"></script>
+<script src="JS/script.js"></script></body></html>

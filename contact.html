@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+    <head><meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Contact AIVIA with questions, feedback and suggestions." name="description"/>
+<meta content="#F7FAFF" name="theme-color"/>
+<title>Contact | AIVIA</title>
+<link href="CSS/style.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="header" id="top">
+<nav class="navbar">
+<a aria-label="AIVIA Home" class="logo" href="index.html">
+    <span class="logo-icon">A</span>
+    <span>AIVIA</span>
+</a>
+
+<ul class="nav-links" id="navLinks">
+<li><a data-i18n="home" href="index.html">{home}</a></li>
+<li><a data-i18n="about" href="about.html">{about}</a></li>
+<li><a data-i18n="fields" href="fields.html">{fields}</a></li>
+<li><a data-i18n="projects" href="projects.html">{projects}</a></li>
+<li><a class="active" data-i18n="contact" href="contact.html">{contact}</a></li>
+</ul>
+
+<div class="nav-actions">
+<button class="language-btn" id="languageBtn" type="button">AR</button>
+<button aria-label="Toggle dark mode" class="theme-btn" id="themeBtn" type="button">☾</button>
+<button aria-expanded="false" aria-label="Open navigation menu" class="menu-btn" id="menuBtn" type="button">☰</button>
+</div>
+
+</nav>
+</header>
+<main>
+    <section class="page-hero">
+        <span class="section-label" data-i18n="contact_label">GET IN TOUCH</span>
+        <h1 data-i18n="contact_title">Have an idea or suggestion?</h1>
+        <p data-i18n="contact_intro">We would love to hear from you. Send a message using the form below.</p>
+        <img alt="A laptop and digital message elements representing communication and connection." class="page-hero-image" src="Images/contact.webp"/>
+    </section>
+<section class="content-section contact-layout">
+    <aside class="content-panel">
+        <h2 data-i18n="contact_details_title">Let's connect</h2>
+        <p data-i18n="contact_details_text">Share your feedback, questions or ideas about AIVIA.</p>
+        <div class="contact-detail">
+            <strong data-i18n="contact_email_label">Email</strong>
+            <span>aivia.platform@example.com</span>
+        </div>
+        <div class="contact-detail">
+            <strong data-i18n="contact_response_label">Response</strong>
+            <span data-i18n="contact_response_text">We aim to respond as soon as possible.</span>
+        </div>
+    </aside>
+<form class="contact-form content-panel" id="contactForm" novalidate="">
+    <h2 data-i18n="contact_form_title">Send us a message</h2>
+
+<div class="form-group">
+    <label data-i18n="name" for="name">Name</label>
+    <input autocomplete="name" id="name" name="name" type="text"/>
+    <small class="field-error" id="nameError"></small>
+</div>
+
+<div class="form-group">
+    <label data-i18n="email" for="email">Email</label>
+    <input autocomplete="email" id="email" name="email" type="email"/>
+    <small class="field-error" id="emailError"></small>
+</div>
+
+<div class="form-group">
+    <label data-i18n="message" for="message">Message</label>
+    <textarea id="message" name="message" rows="5"></textarea>
+    <small class="field-error" id="messageError"></small>
+</div>
+
+<button class="btn btn-primary" data-i18n="submit" type="submit">Send Message</button>
+<p aria-live="polite" class="form-message" id="formMessage" role="status"></p>
+</form>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+
+<div class="footer-brand">
+    <a class="logo" href="index.html">
+        <span class="logo-icon">A</span><span>AIVIA</span></a>
+<p data-i18n="footer_description">Explore technology. Build your future.</p>
+</div>
+
+<div class="footer-links">
+    <h3 data-i18n="footer_quick_links">Quick Links</h3>
+<a data-i18n="home" href="index.html">Home</a>
+<a data-i18n="about" href="about.html">About</a>
+<a data-i18n="fields" href="fields.html">Tech Fields</a>
+<a data-i18n="projects" href="projects.html">Projects</a>
+<a data-i18n="contact" href="contact.html">Contact</a>
+</div>
+
+<div class="footer-contact">
+    <h3 data-i18n="contact">Contact</h3>
+    <p data-i18n="footer_contact_text">Have an idea or suggestion?</p>
+    <a data-i18n="footer_contact_link" href="contact.html">Get in Touch</a>
+</div>
+
+<div class="footer-social">
+    <h3 data-i18n="footer_follow">Follow Us</h3>
+    <p data-i18n="footer_social_text">Explore. Learn. Innovate.</p>
+</div>
+
+</div>
+<div class="footer-bottom">
+    <p>© <span id="currentYear"></span> AIVIA. <span data-i18n="footer_rights">All Rights Reserved.</span></p>
+    <a data-i18n="footer_top" href="#top">Back to Top</a>
+</div>
+</footer>
+
+<script src="JS/translations.js"></script>
+<script src="JS/script.js"></script>
+
+</body>
+</html>
